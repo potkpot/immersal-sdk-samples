@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Immersal VPS for Web + Three.js</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="controls">
+        <label>
+          Token
+          <input id="token" type="password" placeholder="IMMERSAL_TOKEN" autocomplete="off" />
+        </label>
+        <label>
+          Map ID
+          <input id="mapId" type="number" placeholder="12345" />
+        </label>
+        <button id="btnStart">Start localization</button>
+        <button id="btnStop">Stop localization</button>
+        <button id="btnPlace">Place object</button>
+        <button id="btnRotateL">Rotate -15°</button>
+        <button id="btnRotateR">Rotate +15°</button>
+        <button id="btnScaleUp">Scale ×1.1</button>
+        <button id="btnScaleDown">Scale ×0.9</button>
+        <button id="btnDelete">Delete selected</button>
+        <span id="status"></span>
+      </div>
+      <div id="stage">
+        <video id="camera" playsinline muted autoplay></video>
+        <canvas id="three"></canvas>
+      </div>
+      <div id="contentPanel">
+        <h3>Content</h3>
+        <ul id="contentList"></ul>
+        <button id="btnSaveContent">Save current</button>
+        <button id="btnRefreshContent">Refresh</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
